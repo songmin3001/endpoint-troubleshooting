@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+*.db
+results/
+experiments/*.csv
+experiments/*.json
+experiments/*.log
+demo_files/

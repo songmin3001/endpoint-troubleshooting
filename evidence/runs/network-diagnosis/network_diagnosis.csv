@@ -1,0 +1,11 @@
+case,symptom,expected,link,address,gateway,dns,route,firewall,port,tls,proxy,application,before,after,before_correct,after_correct
+1,offline,link,False,True,True,True,True,True,True,True,True,True,link,link,True,True
+2,offline,address,True,False,True,True,True,True,True,True,True,True,link,address,False,True
+3,offline,gateway,True,True,False,True,True,True,True,True,True,True,link,gateway,False,True
+4,name_error,dns,True,True,True,False,True,True,True,True,True,True,dns,dns,True,True
+5,timeout,route,True,True,True,True,False,True,True,True,True,True,route,route,True,True
+6,timeout,firewall,True,True,True,True,True,False,True,True,True,True,route,firewall,False,True
+7,refused,port,True,True,True,True,True,True,False,True,True,True,port,port,True,True
+8,certificate_error,tls,True,True,True,True,True,True,True,False,True,True,tls,tls,True,True
+9,timeout,proxy,True,True,True,True,True,True,True,True,False,True,route,proxy,False,True
+10,http_error,application,True,True,True,True,True,True,True,True,True,False,application,application,True,True

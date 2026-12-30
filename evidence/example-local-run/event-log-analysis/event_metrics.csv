@@ -1,0 +1,3 @@
+method,tp,tn,fp,fn,accuracy
+before,25,125,35,15,0.75
+after,37,146,14,3,0.915
